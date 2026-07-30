@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Środowiska wirtualne
+.venv/
+venv/
+env/
+
+# Cache danych TableShift (pobierane lokalnie, nie trzymamy w repo)
+tmp/
+data/
+*.parquet
+*.feather
+
+# IDE / system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logi
+*.log
+nohup.out

@@ -1,0 +1,4 @@
+split_a,split_b,duplicates_full_record,duplicates_features_only
+train,id_test,0,0
+train,ood_test,0,0
+id_test,ood_test,0,0
